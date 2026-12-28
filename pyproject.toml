@@ -14,7 +14,7 @@ members = ["pkgs/*/*"]
 
 [dependency-groups]
 governance = ["index.toml>=0.3.5,<0.4", "readme-standards==0.2.0", "ssot-registry==0.3.0"]
-test = ["pytest>=8", "license-gate==0.1.0"]
+test = ["pytest>=8", "license-gate==0.1.4"]
 lint = ["ruff", "ty"]
 dev = [{include-group = "governance"}, {include-group = "test"}, {include-group = "lint"}]
 
@@ -33,3 +33,6 @@ repository = "https://github.com/swarmauri/huh"
 ref = "master"
 package_path = "."
 notice_file = "NOTICE"
+
+[tool.pytest.ini_options]
+addopts = ["--pylicense-package=huh"]
