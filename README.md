@@ -1,7 +1,7 @@
 # huh
 
 <!-- readme-standards:begin branding -->
-<p align="center"><a href="https://github.com/swarmauri/huh"><img src="https://github.com/swarmauri/huh/blob/master/docs/assets/project-logo.svg?raw=true" alt="huh logo" width="300"></a></p>
+<p align="center"><a href="https://github.com/swarmauri/huh"><img src="https://github.com/swarmauri/huh/blob/master/docs/assets/project-logo.png?raw=true" alt="Huh logo: a question bubble with terminal and branching symbols" width="300"></a></p>
 <p align="center"><strong>huh</strong></p>
 <p align="center">A lightweight cross-agent skill for deeper explanations</p>
 <p align="center">
@@ -18,8 +18,6 @@
 ## Overview
 
 A lightweight cross-agent skill for deeper explanations.
-
-![Huh logo](docs/assets/project-logo.svg)
 
 When a coding agent gives a confusing answer, reply **huh** or **huh?**. Huh asks the agent to explain the relevant statement in plain language, show why and how it works, give a concrete example, and distinguish evidence from assumptions. No network, tool execution, or code changes are needed.
 

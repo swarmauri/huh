@@ -1,7 +1,7 @@
 # huh
 
 <!-- readme-standards:begin branding -->
-<p align="center"><a href="https://github.com/swarmauri/huh"><img src="https://github.com/swarmauri/huh/blob/master/docs/assets/project-logo.svg?raw=true" alt="huh logo" width="300"></a></p>
+<p align="center"><a href="https://github.com/swarmauri/huh"><img src="https://github.com/swarmauri/huh/blob/master/docs/assets/project-logo.png?raw=true" alt="Huh logo: a question bubble with terminal and branching symbols" width="300"></a></p>
 <p align="center"><strong>huh</strong></p>
 <p align="center">A portable skill for deeper coding-agent explanations</p>
 <p align="center">
