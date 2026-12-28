@@ -1,0 +1,17 @@
+name: ci
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: ["master"]
+  push:
+    branches: ["master"]
+
+permissions:
+  contents: read
+
+jobs:
+  governance:
+    uses: cobycloud/actions/.github/workflows/reusable-monorepo-ci.yml@630b52317e687106b12ed30ea5594b09d3e12738
+    with:
+      actions-revision: "630b52317e687106b12ed30ea5594b09d3e12738"

@@ -1,0 +1,1 @@
+{"claim_ids":["clm:huh.portable-plugin.t0","clm:huh.portable-plugin.t1"],"feature_id":"feat:huh.portable-plugin","schema_version":"ssot.evidence.scaffold.v1","status":"planned","target_tier":"T1","test_ids":["tst:pytest.huh.portable-plugin.t0.proof-graph","tst:pytest.huh.portable-plugin.t1.proof-graph"]}

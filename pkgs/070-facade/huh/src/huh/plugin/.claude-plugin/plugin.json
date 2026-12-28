@@ -1,0 +1,10 @@
+{
+  "name": "huh",
+  "version": "0.1.0",
+  "description": "Turn a brief expression of confusion into a deeper explanation.",
+  "author": {
+    "name": "Swarmauri"
+  },
+  "repository": "https://github.com/swarmauri/huh",
+  "license": "Apache-2.0"
+}

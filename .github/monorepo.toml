@@ -1,0 +1,13 @@
+schema_version = 1
+repository = "swarmauri/huh"
+description = "A lightweight cross-agent skill for deeper explanations"
+owners = ["@cobycloud"]
+branch = "master"
+ecosystems = ["pypi"]
+release = false
+coverage = false
+merge_queue = false
+ssot_profile = "root"
+pnpm_version = ""
+actions_ref = "630b52317e687106b12ed30ea5594b09d3e12738"
+notice = true
